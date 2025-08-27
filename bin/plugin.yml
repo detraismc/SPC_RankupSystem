@@ -1,0 +1,11 @@
+name: Rankup
+version: 1.0
+main: dark.detraismc.rankup.RankupMain
+description: Rankup System SPC
+api-version: 1.16
+depend: [Vault, PlaceholderAPI]
+author: DetraisMC
+commands:
+  rankup:
+    description: rankup command
+    usage: /<command>

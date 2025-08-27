@@ -1,0 +1,11 @@
+# --------------------------------------------------------------
+#
+# Rankup, By DetraisMC
+#
+# --------------------------------------------------------------
+
+# Languange
+Prefix: '&3[&cRankup&3]&f '
+Config-Reload: '%prefix% &aBerhasil menreload config plugin'
+Rankup-Broadcast: '%prefix% &a%player% &bTelah rankup menjadi rank &a%rank%'
+Only-Player: '%prefix% &cCommand ini hanya bisa dipakai oleh player'

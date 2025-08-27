@@ -1,0 +1,243 @@
+# --------------------------------------------------------------
+#
+# Ruby Shop, By DetraisMC
+#
+# --------------------------------------------------------------
+
+GUI-Item-None: LIME_STAINED_GLASS_PANE
+GUI-Item-None-Model: 0
+GUI-Name: '&e&lRankup'
+
+# Languange
+No-Money: '%prefix% &cKau tidak mempunyai cukup uang untuk membeli itu'
+No-Playtime: '%prefix% &cKau tidak mempunyai cukup playtime untuk membeli itu'
+No-Perm: '%prefix% &cKau tidak mempunyai permisi untuk membeli itu'
+
+
+# GUI Rankup
+Rankup:
+  '12': # Slot GUI
+    Item-Material: STONE
+    Item-Model: 0
+    Head-Texture: "None"
+    Glowing: false
+    Item-Name: '&7Stone' # GUI Name
+    Lore: # GUI Lore
+      - '&a&l= &b&lHarga'
+      - '&3> &a5.000 SPD'
+      - '&3> &aBermain selama 10 jam'
+      - '&3> &aRank Wood'
+      - ''
+      - '&a&l= &b&lFitur'
+      - '&3> &6Semua Fitur Rank Wood'
+      - '&3> &6+ 1000 max claim [Total: 6000]'
+      - '&3> &e+ 1 Sethome [Total: 2]'
+      - '&3> &6Kit Stone [128 Stonebrick] Setiap 2 jam'
+      - '&3> &eVote dapat 1000 SPD dan 2 Crystal'
+      - ''
+      - '&a» Click to Rankup «'
+    Money-Cost: 5000 # Money Cost when clicked
+    Playtime-Cost: 10 # Hour Playtime needed
+    Required-Permission: 'rankup.Stone' # Permission when clicked, leave nothing to no permission
+    Command: # Run Command when buy
+      - 'lp user %player% promote f2p'
+      - '[delay]fixclaim'
+  '13':
+    Item-Material: COAL
+    Item-Model: 0
+    Head-Texture: "None"
+    Glowing: false
+    Item-Name: '&8Coal'
+    Lore:
+      - '&a&l= &b&lHarga'
+      - '&3> &a25.000 SPD'
+      - '&3> &aBermain selama 1 Hari'
+      - '&3> &aRank Stone'
+      - ''
+      - '&a&l= &b&lFitur'
+      - '&3> &6Semua Fitur Rank Stone'
+      - '&3> &eAkses /playervault untuk inventory'
+      - '  &etambahan untuk menyimpan barang.'
+      - '&3> &6Akses /realname untuk mengetahui nama asli'
+      - '  &6orang yang memakai /nick'
+      - '&3> &e+ 1000 max claim [Total: 7000]'
+      - '&3> &6+ 1 Sethome [Total: 3]'
+      - '&3> &eKit Coal [64 Coal] Setiap 2 jam'
+      - '&3> &6Vote dapat 1500 SPD dan 2 Crystal'
+      - ''
+      - '&a» Click to Rankup «'
+    Money-Cost: 25000
+    Playtime-Cost: 24
+    Required-Permission: 'rankup.Coal'
+    Command:
+      - 'lp user %player% promote f2p'
+      - '[delay]fixclaim'
+  '14':
+    Item-Material: IRON_INGOT
+    Item-Model: 0
+    Head-Texture: "None"
+    Glowing: false
+    Item-Name: '&fIron Ingot'
+    Lore:
+      - '&a&l= &b&lHarga'
+      - '&3> &a50.000 SPD'
+      - '&3> &aBermain selama 3 Hari'
+      - '&3> &aRank Coal'
+      - ''
+      - '&a&l= &b&lFitur'
+      - '&3> &6Semua Fitur Rank Coal'
+      - '&3> &ePlayervault mempunyai 4 baris slot'
+      - '&3> &6Akses command /wts, /wtb, /wtt'
+      - '&3> &e+ 1000 max claim [Total: 8000]'
+      - '&3> &6+ 1 Sethome [Total: 4]'
+      - '&3> &eKit Iron [32 Iron Ingot] Setiap 2 jam'
+      - '&3> &6Vote dapat 2000 SPD dan 3 Crystal'
+      - ''
+      - '&a» Click to Rankup «'
+    Money-Cost: 50000
+    Playtime-Cost: 72
+    Required-Permission: 'rankup.Iron'
+    Command:
+      - 'lp user %player% promote f2p'
+      - '[delay]fixclaim'
+  '15':
+    Item-Material: LAPIS_LAZULI
+    Item-Model: 0
+    Head-Texture: "None"
+    Glowing: false
+    Item-Name: '&1LapisLazuli'
+    Lore:
+      - '&a&l= &b&lHarga'
+      - '&3> &a100.000 SPD'
+      - '&3> &aBermain selama 6 Hari'
+      - '&3> &aRank Iron'
+      - ''
+      - '&a&l= &b&lFitur'
+      - '&3> &6Semua Fitur Rank Iron'
+      - '&3> &eAkses /workbench untuk membuka crafting table'
+      - '&3> &6Akses /disposal untuk membuka tempat sampah'
+      - '&3> &e+ 1000 max claim [Total: 9000]'
+      - '&3> &6+ 1 Sethome [Total: 5]'
+      - '&3> &eKit Lapis [64 Lapis Lazuli] Setiap 2 jam'
+      - '&3> &6Vote dapat 2500 SPD dan 3 Crystal'
+      - '&3> &eAkses /expstore untuk save exp ke botol'
+      - ''
+      - '&a» Click to Rankup «'
+    Money-Cost: 100000
+    Playtime-Cost: 144
+    Required-Permission: 'rankup.Lapislazuli'
+    Command:
+      - 'lp user %player% promote f2p'
+      - '[delay]fixclaim'
+  '16':
+    Item-Material: REDSTONE
+    Item-Model: 0
+    Head-Texture: "None"
+    Glowing: false
+    Item-Name: '&cRedstone'
+    Lore:
+      - '&a&l= &b&lHarga'
+      - '&3> &a200.000 SPD'
+      - '&3> &aBermain selama 12 Hari'
+      - '&3> &aRank Lapis Lazuli'
+      - ''
+      - '&a&l= &b&lFitur'
+      - '&3> &6Semua Fitur Rank Iron'
+      - '&3> &eAkses /co i untuk melihat siapa yang grief'
+      - '&3> &6Playervault mempunyai 5 baris slot'
+      - '&3> &e+ 1000 max claim [Total: 10000]'
+      - '&3> &6+ 1 Sethome [Total: 6]'
+      - '&3> &eKit Redstone [64 Redstone] Setiap 2 jam'
+      - '&3> &6Vote dapat 3000 SPD dan 3 Crystal'
+      - ''
+      - '&a» Click to Rankup «'
+    Money-Cost: 200000
+    Playtime-Cost: 288
+    Required-Permission: 'rankup.Redstone'
+    Command:
+      - 'lp user %player% promote f2p'
+      - '[delay]fixclaim'
+  '17':
+    Item-Material: GOLD_INGOT
+    Item-Model: 0
+    Head-Texture: "None"
+    Glowing: false
+    Item-Name: '&6&lGold'
+    Lore:
+      - '&a&l= &b&lHarga'
+      - '&3> &a400.000 SPD'
+      - '&3> &aBermain selama 25 Hari'
+      - '&3> &aRank Redstone'
+      - ''
+      - '&a&l= &b&lFitur'
+      - '&3> &6Semua Fitur Rank Redstone'
+      - '&3> &eAkses /nick tetapi tidak mempunyai warna'
+      - '&3> &6Playervault mempunyai 6 baris slot'
+      - '&3> &e+ 1000 max claim [Total: 11000]'
+      - '&3> &6+ 1 Sethome [Total: 7]'
+      - '&3> &eKit Gold [32 Gold Ingot] Setiap 2 jam'
+      - '&3> &6Vote dapat 4000 SPD dan 4 Crystal'
+      - ''
+      - '&a» Click to Rankup «'
+    Money-Cost: 400000
+    Playtime-Cost: 600
+    Required-Permission: 'rankup.Gold'
+    Command:
+      - 'lp user %player% promote f2p'
+      - '[delay]fixclaim'
+  '18':
+    Item-Material: EMERALD
+    Item-Model: 0
+    Head-Texture: "None"
+    Glowing: false
+    Item-Name: '&a&lEmerald'
+    Lore:
+      - '&a&l= &b&lHarga'
+      - '&3> &a800.000 SPD'
+      - '&3> &aBermain selama 40 Hari'
+      - '&3> &aRank Gold'
+      - ''
+      - '&a&l= &b&lFitur'
+      - '&3> &6Semua Fitur Rank Gold'
+      - '&3> &eAkses /hat untuk mengubah block ditangan menjadi topi'
+      - '&3> &6Akses /ec untuk membuka enderchest dimana saja'
+      - '&3> &e+ 1000 max claim [Total: 11000]'
+      - '&3> &6+ 1 Sethome [Total: 7]'
+      - '&3> &eKit Emerald [20 Emerald] Setiap 2 jam'
+      - '&3> &6Vote dapat 5000 SPD dan 4 Crystal'
+      - ''
+      - '&a» Click to Rankup «'
+    Money-Cost: 800000
+    Playtime-Cost: 960
+    Required-Permission: 'rankup.Emerald'
+    Command:
+      - 'lp user %player% promote f2p'
+      - '[delay]fixclaim'
+  '19':
+    Item-Material: DIAMOND
+    Item-Model: 0
+    Head-Texture: "None"
+    Glowing: false
+    Item-Name: '&b&lDiamond'
+    Lore:
+      - '&a&l= &b&lHarga'
+      - '&3> &a1.600.000 SPD'
+      - '&3> &aBermain selama 60 Hari'
+      - '&3> &aRank Emerald'
+      - ''
+      - '&a&l= &b&lFitur'
+      - '&3> &6Semua Fitur Rank Emerald'
+      - '&3> &eAkses command /fly untuk terbang'
+      - '&3> &6+1 Max Player Warp [Total: 2]'
+      - '&3> &e+ 1000 max claim [Total: 13000]'
+      - '&3> &6+ 1 Sethome [Total: 9]'
+      - '&3> &eKit Diamond [20 Diamond] Setiap 2 jam'
+      - '&3> &6Vote dapat 6000 SPD dan 5 Crystal'
+      - ''
+      - '&a» Click to Rankup «'
+    Money-Cost: 1600000
+    Playtime-Cost: 1440
+    Required-Permission: 'rankup.Emerald'
+    Command:
+      - 'lp user %player% promote f2p'
+      - '[delay]fixclaim'
